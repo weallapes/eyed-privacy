@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EYED — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111111;
+      --muted: #666666;
+      --border: #e5e5e5;
+      --accent: #000000;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d0d0d;
+        --fg: #f0f0f0;
+        --muted: #999999;
+        --border: #2a2a2a;
+        --accent: #ffffff;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 48px;
+    }
+    .lang-btn {
+      padding: 6px 16px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--bg);
+      border-color: var(--accent);
+    }
+    .section { display: none; }
+    .section.active { display: block; }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 48px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 36px 0 12px;
+    }
+    p { color: var(--fg); margin-bottom: 12px; }
+    .highlight-box {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .highlight-box p { margin: 0; font-weight: 500; }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    li { margin-bottom: 6px; color: var(--fg); }
+    a { color: var(--fg); }
+    .footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('en')">English</button>
+      <button class="lang-btn" onclick="setLang('ko')">한국어</button>
+    </div>
+
+    <!-- English -->
+    <div id="section-en" class="section active">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">EYED · Last updated: May 5, 2025</p>
+
+      <div class="highlight-box">
+        <p>EYED does not collect, store, or transmit any personal information.<br>All processing happens entirely on your device.</p>
+      </div>
+
+      <h2>Information We Collect</h2>
+      <p>We do not collect any personal information. EYED is a local video analysis tool — no data ever leaves your device.</p>
+
+      <h2>Device Permissions</h2>
+      <p>EYED requests access to your Photo Library for the following purposes:</p>
+      <ul>
+        <li><strong>Read access</strong> — to let you select videos for analysis</li>
+        <li><strong>Write access</strong> — to save extracted frames to your camera roll</li>
+      </ul>
+      <p>Your photos and videos are never uploaded, shared, or transmitted to any server.</p>
+
+      <h2>Data Storage</h2>
+      <p>The app stores the following data locally on your device only:</p>
+      <ul>
+        <li>App theme preference (light / dark / system)</li>
+        <li>Recently opened video file names and paths</li>
+        <li>Project metadata (in/out points, annotations)</li>
+      </ul>
+      <p>This data never leaves your device and can be deleted by uninstalling the app.</p>
+
+      <h2>Analytics & Tracking</h2>
+      <p>EYED contains no analytics tools, no crash reporters, no advertising SDKs, and no tracking of any kind.</p>
+
+      <h2>Third-Party Services</h2>
+      <p>EYED does not use any third-party services that collect data.</p>
+
+      <h2>Children's Privacy</h2>
+      <p>EYED does not collect personal information from anyone, including children under 13.</p>
+
+      <h2>Changes to This Policy</h2>
+      <p>If this policy changes, we will update the "Last updated" date above. Continued use of the app after changes constitutes acceptance of the new policy.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this privacy policy?<br>
+      Email: <a href="mailto:weallapes@gmail.com">weallapes@gmail.com</a></p>
+
+      <div class="footer">
+        <p>EYED is developed by weallapes · <a href="https://github.com/weallapes">github.com/weallapes</a></p>
+      </div>
+    </div>
+
+    <!-- 한국어 -->
+    <div id="section-ko" class="section">
+      <h1>개인정보처리방침</h1>
+      <p class="subtitle">EYED · 최종 수정일: 2025년 5월 5일</p>
+
+      <div class="highlight-box">
+        <p>EYED는 어떠한 개인정보도 수집, 저장, 전송하지 않습니다.<br>모든 처리는 사용자의 기기 내에서만 이루어집니다.</p>
+      </div>
+
+      <h2>수집하는 정보</h2>
+      <p>EYED는 개인정보를 수집하지 않습니다. 로컬 비디오 분석 도구로서, 어떠한 데이터도 기기 밖으로 전송되지 않습니다.</p>
+
+      <h2>기기 권한</h2>
+      <p>EYED는 다음 목적으로 사진 보관함 접근 권한을 요청합니다:</p>
+      <ul>
+        <li><strong>읽기 권한</strong> — 분석할 비디오를 선택하기 위해</li>
+        <li><strong>쓰기 권한</strong> — 추출한 프레임을 카메라 롤에 저장하기 위해</li>
+      </ul>
+      <p>사진 및 비디오는 절대 업로드, 공유, 또는 외부 서버로 전송되지 않습니다.</p>
+
+      <h2>데이터 저장</h2>
+      <p>앱은 다음 데이터만 기기 내부에 로컬로 저장합니다:</p>
+      <ul>
+        <li>앱 테마 설정 (라이트 / 다크 / 시스템)</li>
+        <li>최근 열었던 비디오 파일명 및 경로</li>
+        <li>프로젝트 메타데이터 (인/아웃 포인트, 주석)</li>
+      </ul>
+      <p>이 데이터는 기기를 벗어나지 않으며, 앱 삭제 시 함께 삭제됩니다.</p>
+
+      <h2>분석 및 추적</h2>
+      <p>EYED에는 분석 도구, 오류 수집 도구, 광고 SDK, 그 어떠한 추적 기능도 포함되어 있지 않습니다.</p>
+
+      <h2>제3자 서비스</h2>
+      <p>EYED는 데이터를 수집하는 제3자 서비스를 사용하지 않습니다.</p>
+
+      <h2>아동 개인정보 보호</h2>
+      <p>EYED는 만 13세 미만 아동을 포함하여 누구의 개인정보도 수집하지 않습니다.</p>
+
+      <h2>방침 변경</h2>
+      <p>방침이 변경될 경우 위의 최종 수정일을 업데이트합니다. 변경 후 앱을 계속 사용하면 새로운 방침에 동의한 것으로 간주됩니다.</p>
+
+      <h2>문의</h2>
+      <p>개인정보처리방침에 대한 문의사항은 아래로 연락해 주세요.<br>
+      이메일: <a href="mailto:weallapes@gmail.com">weallapes@gmail.com</a></p>
+
+      <div class="footer">
+        <p>EYED는 weallapes가 개발합니다 · <a href="https://github.com/weallapes">github.com/weallapes</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+      document.getElementById('section-' + lang).classList.add('active');
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
