@@ -38,6 +38,7 @@
       display: flex;
       gap: 8px;
       margin-bottom: 48px;
+      flex-wrap: wrap;
     }
     .lang-btn {
       padding: 6px 16px;
@@ -98,14 +99,16 @@
 <body>
   <div class="container">
     <div class="lang-toggle">
-      <button class="lang-btn active" onclick="setLang('en')">English</button>
-      <button class="lang-btn" onclick="setLang('ko')">한국어</button>
+      <button class="lang-btn active" onclick="setLang('en', this)">English</button>
+      <button class="lang-btn" onclick="setLang('ko', this)">한국어</button>
+      <button class="lang-btn" onclick="setLang('ja', this)">日本語</button>
+      <button class="lang-btn" onclick="setLang('zh', this)">中文</button>
     </div>
 
     <!-- English -->
     <div id="section-en" class="section active">
       <h1>Privacy Policy</h1>
-      <p class="subtitle">EYED · Last updated: May 5, 2025</p>
+      <p class="subtitle">EYED · Last updated: May 23, 2026</p>
 
       <div class="highlight-box">
         <p>EYED does not collect, store, or transmit any personal information.<br>All processing happens entirely on your device.</p>
@@ -131,7 +134,15 @@
       </ul>
       <p>This data never leaves your device and can be deleted by uninstalling the app.</p>
 
-      <h2>Analytics & Tracking</h2>
+      <h2>In-App Purchases</h2>
+      <p>EYED offers an optional Pro subscription (monthly plan).</p>
+      <ul>
+        <li>All payments are processed by Apple through the App Store.</li>
+        <li>We do not collect or store any payment information.</li>
+        <li>Subscriptions can be managed in <strong>iOS Settings → Apple ID → Subscriptions</strong>.</li>
+      </ul>
+
+      <h2>Analytics &amp; Tracking</h2>
       <p>EYED contains no analytics tools, no crash reporters, no advertising SDKs, and no tracking of any kind.</p>
 
       <h2>Third-Party Services</h2>
@@ -155,7 +166,7 @@
     <!-- 한국어 -->
     <div id="section-ko" class="section">
       <h1>개인정보처리방침</h1>
-      <p class="subtitle">EYED · 최종 수정일: 2025년 5월 5일</p>
+      <p class="subtitle">EYED · 최종 수정일: 2026년 5월 23일</p>
 
       <div class="highlight-box">
         <p>EYED는 어떠한 개인정보도 수집, 저장, 전송하지 않습니다.<br>모든 처리는 사용자의 기기 내에서만 이루어집니다.</p>
@@ -181,6 +192,14 @@
       </ul>
       <p>이 데이터는 기기를 벗어나지 않으며, 앱 삭제 시 함께 삭제됩니다.</p>
 
+      <h2>인앱 결제</h2>
+      <p>EYED는 선택적 Pro 월간 구독을 제공합니다.</p>
+      <ul>
+        <li>모든 결제는 App Store를 통해 Apple이 처리합니다.</li>
+        <li>당사는 결제 정보를 수집하거나 저장하지 않습니다.</li>
+        <li>구독은 <strong>iOS 설정 → Apple ID → 구독</strong>에서 관리할 수 있습니다.</li>
+      </ul>
+
       <h2>분석 및 추적</h2>
       <p>EYED에는 분석 도구, 오류 수집 도구, 광고 SDK, 그 어떠한 추적 기능도 포함되어 있지 않습니다.</p>
 
@@ -201,14 +220,130 @@
         <p>EYED는 weallapes가 개발합니다 · <a href="https://github.com/weallapes">github.com/weallapes</a></p>
       </div>
     </div>
+
+    <!-- 日本語 -->
+    <div id="section-ja" class="section">
+      <h1>プライバシーポリシー</h1>
+      <p class="subtitle">EYED · 最終更新日: 2026年5月23日</p>
+
+      <div class="highlight-box">
+        <p>EYEDは個人情報を一切収集、保存、送信しません。<br>すべての処理はお使いのデバイス上でのみ行われます。</p>
+      </div>
+
+      <h2>収集する情報</h2>
+      <p>個人情報は収集しません。EYEDはローカルの動画分析ツールであり、いかなるデータもデバイスの外に送信されません。</p>
+
+      <h2>デバイスの権限</h2>
+      <p>EYEDは以下の目的でフォトライブラリへのアクセスを要求します:</p>
+      <ul>
+        <li><strong>読み取りアクセス</strong> — 分析する動画を選択するため</li>
+        <li><strong>書き込みアクセス</strong> — 抽出したフレームをカメラロールに保存するため</li>
+      </ul>
+      <p>写真や動画がアップロード、共有、または外部サーバーに送信されることは一切ありません。</p>
+
+      <h2>データの保存</h2>
+      <p>アプリはデバイス内にのみ以下のデータをローカル保存します:</p>
+      <ul>
+        <li>アプリのテーマ設定 (ライト / ダーク / システム)</li>
+        <li>最近開いた動画ファイルの名前とパス</li>
+        <li>プロジェクトのメタデータ (イン/アウト点、注釈)</li>
+      </ul>
+      <p>このデータはデバイスの外に出ることはなく、アプリを削除することで消去できます。</p>
+
+      <h2>アプリ内購入</h2>
+      <p>EYEDはオプションのPro月額プランを提供しています。</p>
+      <ul>
+        <li>すべての決済はApp StoreでAppleが処理します。</li>
+        <li>決済情報の収集や保存は行いません。</li>
+        <li>サブスクリプションは<strong>iOS設定 → Apple ID → サブスクリプション</strong>で管理できます。</li>
+      </ul>
+
+      <h2>アナリティクスとトラッキング</h2>
+      <p>EYEDには分析ツール、クラッシュレポーター、広告SDK、およびいかなる追跡機能も含まれていません。</p>
+
+      <h2>サードパーティサービス</h2>
+      <p>EYEDはデータを収集するサードパーティサービスを使用していません。</p>
+
+      <h2>子どものプライバシー</h2>
+      <p>EYEDは13歳未満の子どもを含む、いかなる人物の個人情報も収集しません。</p>
+
+      <h2>ポリシーの変更</h2>
+      <p>ポリシーが変更された場合、上記の「最終更新日」を更新します。変更後もアプリを継続して使用することで、新しいポリシーに同意したものとみなされます。</p>
+
+      <h2>お問い合わせ</h2>
+      <p>プライバシーポリシーに関するご質問は以下までご連絡ください。<br>
+      メール: <a href="mailto:weallapes@gmail.com">weallapes@gmail.com</a></p>
+
+      <div class="footer">
+        <p>EYEDはweallapesが開発しています · <a href="https://github.com/weallapes">github.com/weallapes</a></p>
+      </div>
+    </div>
+
+    <!-- 中文 -->
+    <div id="section-zh" class="section">
+      <h1>隐私政策</h1>
+      <p class="subtitle">EYED · 最后更新：2026年5月23日</p>
+
+      <div class="highlight-box">
+        <p>EYED不收集、存储或传输任何个人信息。<br>所有处理均在您的设备上本地完成。</p>
+      </div>
+
+      <h2>收集的信息</h2>
+      <p>我们不收集任何个人信息。EYED是一款本地视频分析工具，任何数据都不会离开您的设备。</p>
+
+      <h2>设备权限</h2>
+      <p>EYED出于以下目的请求访问您的照片库：</p>
+      <ul>
+        <li><strong>读取权限</strong> — 选择用于分析的视频</li>
+        <li><strong>写入权限</strong> — 将提取的帧保存到相册</li>
+      </ul>
+      <p>您的照片和视频永远不会被上传、共享或传输到任何服务器。</p>
+
+      <h2>数据存储</h2>
+      <p>应用仅在您的设备本地存储以下数据：</p>
+      <ul>
+        <li>应用主题偏好（浅色 / 深色 / 系统）</li>
+        <li>最近打开的视频文件名和路径</li>
+        <li>项目元数据（入/出点、注释）</li>
+      </ul>
+      <p>这些数据不会离开您的设备，卸载应用后将被删除。</p>
+
+      <h2>应用内购买</h2>
+      <p>EYED提供可选的Pro月度订阅。</p>
+      <ul>
+        <li>所有付款均通过App Store由Apple处理。</li>
+        <li>我们不收集或存储任何支付信息。</li>
+        <li>订阅可在<strong>iOS设置 → Apple ID → 订阅</strong>中管理。</li>
+      </ul>
+
+      <h2>分析与追踪</h2>
+      <p>EYED不包含任何分析工具、崩溃报告器、广告SDK或任何形式的追踪功能。</p>
+
+      <h2>第三方服务</h2>
+      <p>EYED不使用任何收集数据的第三方服务。</p>
+
+      <h2>儿童隐私</h2>
+      <p>EYED不收集任何人的个人信息，包括13岁以下儿童。</p>
+
+      <h2>政策变更</h2>
+      <p>如果本政策发生变更，我们将更新上方的"最后更新"日期。在变更后继续使用本应用即表示您接受新政策。</p>
+
+      <h2>联系我们</h2>
+      <p>如有关于本隐私政策的疑问，请通过以下方式联系我们。<br>
+      邮箱：<a href="mailto:weallapes@gmail.com">weallapes@gmail.com</a></p>
+
+      <div class="footer">
+        <p>EYED由weallapes开发 · <a href="https://github.com/weallapes">github.com/weallapes</a></p>
+      </div>
+    </div>
   </div>
 
   <script>
-    function setLang(lang) {
+    function setLang(lang, btn) {
       document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
       document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
       document.getElementById('section-' + lang).classList.add('active');
-      event.target.classList.add('active');
+      btn.classList.add('active');
     }
   </script>
 </body>
